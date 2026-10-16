@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>코딩애플 - 실용 자바스크립트 3강 : function 언제 쓰는지 아십니까</title>
+		<link rel="stylesheet" href="main.css" />
+	</head>
+	<body>
+		<div id="ab" class="alert-box">
+			<p id="titl">Alert 박스</p>
+			<button type="button" id="close">x</button>
+		</div>
+
+		<button type="button" onclick=" 알림창('block', '아이디를 입력해주세요')">열어</button>
+		<button type="button" onclick=" 알림창('block', '비밀번호를 입력해주세요')">열어</button>
+
+		<script>
+
+			// function 알림창열기(){
+			// 	document.getElementById('ab').style.display='block'
+			// }
+
+			// function 알림창닫기(){
+			// 	document.getElementById('ab').style.display='none'
+			// }
+
+			function 알림창(구멍, 내용){
+				document.getElementById('ab').style.display= 구멍;
+				document.getElementById('titl').innerHTML= 내용;
+			}
+
+			// 이벤트리스너
+			document.getElementById('close').addEventListener('click', function(){
+				알림창('none');
+			});
+		</script>
+	</body>
+</html>
